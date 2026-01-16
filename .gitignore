@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+**/node_modules/
+aws/**/node_modules/
+*/node_modules/
+
+
+# Allow markdown files
+!*.md
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+.env
+.env*.local
+.vercel
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
